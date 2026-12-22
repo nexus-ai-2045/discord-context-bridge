@@ -197,7 +197,7 @@ reply UI が 0 件または複数件の場合、通常 message box へ fallback 
 
 この public repo の PR は、Discord Context Bridge の public-safe なコード、docs、tests だけを含めます。
 
-FDE 原則は `nexus-ai-2045/fractal-decision-ecosystem`、Nexus AI の私的運用や Obsidian/SSOT は `nexus-ai-2045/nexus_ai`、記事 draft は private draft 側に分けます。
+FDE 原則、Nexus AI の私的運用や Obsidian/SSOT、記事 draft は、それぞれ非公開の別リポジトリ側に分けます。
 
 PR を作る前に `python3 scripts/pr_readiness_preflight.py --fetch --gh-switch --json` を実行し、
 PR 元ブランチが現在の `origin/main` を含むこと、対象 repo が
