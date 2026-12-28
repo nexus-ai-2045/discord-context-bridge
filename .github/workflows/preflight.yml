@@ -9,6 +9,6 @@ permissions:
   contents: read
 jobs:
   gate:
-    uses: nexus-ai-2045/repo-preflight/.github/workflows/preflight-gate.yml@dc6e68322167f4ccc32ea05b2c526d2c41e4c47c
+    uses: nexus-ai-2045/repo-preflight/.github/workflows/preflight-gate.yml@fe5dc0d911e9ef7439d42fd0633acb6f6fe389b5
     with:
       preflight-ref: e0ef434ae39163fe1b372a18ef3e52dc4c705e01
