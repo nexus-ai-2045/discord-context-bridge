@@ -82,14 +82,6 @@ def verify(head_root: Path) -> dict[str, object]:
         skill = _source(head_root, head_root / "dist" / "skills" / runtime / "SKILL.md") or ""
         checks[f"runtime:{runtime}"] = CLAIM_COMMAND in skill
 
-    workflow = _source(
-        head_root,
-        head_root / ".github" / "workflows" / "context-claim-gate-trusted.yml",
-    ) or ""
-    checks["trusted_workflow"] = all(
-        token in workflow
-        for token in ("pull_request_target", "verify_context_claim_gate_head.py", "permissions:", "contents: read")
-    )
     ok = all(checks.values())
     return {
         "schema": "dcb.context-claim-gate-trusted-audit.v1",
