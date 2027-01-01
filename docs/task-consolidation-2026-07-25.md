@@ -14,7 +14,7 @@ schema_version: fact-provenance/v1
 
 | thread id | タイトル | cwd | 取得状態 | 主な内容 |
 |---|---|---|---|---|
-| `019f4ea1-51e0-72e1-acfb-b7e6cacfaa83` | レビューと分析 | `<local-dcb-repo>` | partial | repo レビュー、CodeQL、PR #25、運用 automation。後半は `nexus_ai` の横断運用へ拡張しており、DCB固有事項だけ採用 |
+| `019f4ea1-51e0-72e1-acfb-b7e6cacfaa83` | レビューと分析 | `<local-dcb-repo>` | partial | repo レビュー、CodeQL、PR #25、運用 automation。後半は非公開リポジトリの横断運用へ拡張しており、DCB固有事項だけ採用 |
 | `019f95c6-1670-7bd0-9997-49183d382c0e` | discord-context-bridge レビュー | `<local-nexus-ai>` | partial | public-safe 契約、HTTP auth 認証、safe-store、PR #29、レビュー指摘と修正履歴 |
 | `019f8d53-6edc-79d0-8cb0-d6da9ab9d8b7` | 8/1イベント | `<local-nexus-ai>` | partial | Discord 可視DOM取得、限定公開保存、添付保存、外部公開停止線。製品実装とは別の利用実績 |
 | `019ed337-0b15-7721-b232-ef4e02731581` | observed-full closeout 実装 | `<local-nexus-ai>` | saved-summary | `observed_full_verified` と `api_full.verified=false` の分離、二重走査・anchor・添付manifest |
