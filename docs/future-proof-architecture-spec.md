@@ -5,7 +5,7 @@ Measured: 2026-07-14
 Scope: local-first / read-only capture, normalization, projection, review support, Nexus repository pattern
 
 obsidian_check:
-- query_or_file: Documents/brain/pre-execution-fact-check-gate.md / Documents/brain/scope-routing-gate.md / Documents/nexus_ai/references/ssot-output-gate-and-repo-routing.md
+- query_or_file: Documents/brain/pre-execution-fact-check-gate.md / Documents/brain/scope-routing-gate.md / 非公開の運用リポジトリの references/ssot-output-gate-and-repo-routing.md
 - source_status: active
 - adopted_ssot: 事前 fact tag、scope_route、SSOT repo routing、公開境界を採用
 - fact_tags_used: yes
@@ -139,9 +139,9 @@ Discord 固有 field は `source_extensions` に隔離する。reader は未知 
 
 Nexus 共通では、projection を repo ごとの「人間が判断するための view」として扱う。例えば:
 
-- `nexus_ai`: automation readiness report、post-publish queue result、repo routing report
+- 非公開の運用リポジトリ: automation readiness report、post-publish queue result、repo routing report
 - `note-publishing-suite`: publish readiness、PUBLIC_READY、secret scan summary
-- `fractal-decision-ecosystem`: routing rule、ADR status、gate result
+- 非公開の判断基準リポジトリ: routing rule、ADR status、gate result
 - `discord-context-bridge`: capture manifest、context passport、decision card
 
 ## 6. Application Service
@@ -295,7 +295,7 @@ Nexus 共通の最初の一手は、実装分割ではなく contract test で�
 | Wave | 対象 | 目的 |
 |---|---|---|
 | 0 | `discord-context-bridge` | 型の実証。contract -> split -> adapter -> gate の順で進める |
-| 1 | `nexus_ai` local automation / readiness scripts | local/external 分離と出力契約を揃える |
+| 1 | 非公開の運用リポジトリの local automation / readiness scripts | local/external 分離と出力契約を揃える |
 | 2 | public package repos | PUBLIC_READY、secret scan、visibility stopline を揃える |
 | 3 | FDE / routing repos | scope_route、fact tag、ADR/gate contract を揃える |
 | 4 | 共同 repo clones | clone placement、identity guard、PR stopline を揃える |

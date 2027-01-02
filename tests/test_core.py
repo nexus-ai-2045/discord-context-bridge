@@ -6071,7 +6071,7 @@ def test_gh_guard_reports_account_drift_and_switch(monkeypatch):
 def test_gh_guard_rejects_wrong_repository_and_unexpected_identity(monkeypatch):
     gh_guard = load_script_module("gh_guard_wrong_repo_for_test", ROOT / "scripts" / "gh_guard.py")
 
-    monkeypatch.setattr(gh_guard, "get_remote_url", lambda remote: "https://github.com/nexus-ai-2045/nexus_ai.git")
+    monkeypatch.setattr(gh_guard, "get_remote_url", lambda remote: "https://github.com/nexus-ai-2045/other-repo.git")
     monkeypatch.setattr(gh_guard, "get_active_gh_account", lambda: ("unexpected-account", True, ""))
     monkeypatch.setattr(
         gh_guard,
@@ -6082,7 +6082,7 @@ def test_gh_guard_rejects_wrong_repository_and_unexpected_identity(monkeypatch):
     report = gh_guard.build_report("origin", switch=False)
 
     assert report["ok"] is False
-    assert report["actual_repository"] == "nexus_ai"
+    assert report["actual_repository"] == "other-repo"
     assert report["account_matches"] is False
     assert report["repository_matches"] is False
     assert report["git_author_matches"] is False

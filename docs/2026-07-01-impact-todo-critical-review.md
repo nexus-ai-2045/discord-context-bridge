@@ -21,7 +21,7 @@ external_action: none
 
 ローカル実装、テスト、dashboard、GitHub PR 状態は green。
 この判定は `discord-context-bridge` 専用repo単体に限定する。
-`nexus_ai` 親repo、旧clone、別packageの public 配下整理は、このリポの残務判定に含めない。
+非公開の親repo、旧clone、別packageの public 配下整理は、このリポの残務判定に含めない。
 
 ## 実測
 
@@ -52,7 +52,7 @@ external_action: none
 
 ### Lane B: 親repo public配下整理
 
-- 目的: `Documents/nexus_ai` の `public/discord-context-bridge` と `public/note-publishing-suite` 削除状態を整理する。
+- 目的: 非公開の親repo の `public/discord-context-bridge` と `public/note-publishing-suite` 削除状態を整理する。
 - 現在地: 大量削除と他lane差分が混在。
 - 次アクション: `public/` だけの復旧/移管方針を決める。
 - stopline: 他lane差分の巻き戻し、広域restore、push。
